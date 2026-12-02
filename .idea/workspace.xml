@@ -5,14 +5,25 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="b58a22dc-3b6d-48d6-b827-303ecb471d0d" name="Changes" comment="glitch core v5">
+      <change afterPath="$PROJECT_DIR$/packages/content/content/projects/artist-virality.mdx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/packages/content/content/projects/coterie.mdx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/packages/content/content/projects/lgit-rogue.mdx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/packages/content/content/projects/provenance.mdx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/packages/content/content/projects/sibyl.mdx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/packages/content/content/projects/street-supply.mdx" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/components/glitch/GlitchCoreCanvas.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/glitch/GlitchCoreCanvas.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/components/glitch/GlitchCoreProvider.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/glitch/GlitchCoreProvider.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/apps/lgit/next.config.ts" beforeDir="false" afterPath="$PROJECT_DIR$/apps/lgit/next.config.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/apps/lgit/src/app/work/page.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/apps/lgit/src/app/work/page.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/apps/lgit/src/components/work/WorkContent.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/apps/lgit/src/components/work/WorkContent.tsx" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="218" />
+    <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
   </component>
   <component name="Git.Settings">
     <option name="RECENT_BRANCH_BY_REPOSITORY">
@@ -39,6 +50,10 @@
   <component name="KubernetesApiProvider">{
   &quot;isMigrated&quot;: true
 }</component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
   <component name="ProblemsViewState">
     <option name="selectedTabId" value="CurrentFile" />
     <option name="showPreview" value="true" />
@@ -47,7 +62,6 @@
   &quot;associatedIndex&quot;: 6
 }</component>
   <component name="ProjectId" id="33VTF7rAoeGcklrWOdf93EOV5cp" />
-  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -55,9 +69,13 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "Node.js.Unnamed.executor": "Run",
+    "RunOnceActivity.MCP Project settings loaded": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "preprod",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "feat/auftritt",
     "ignore.virus.scanning.warn.message": "true",
     "junie.onboarding.icon.badge.shown": "true",
     "kotlin-language-version-configured": "true",
@@ -74,6 +92,7 @@
     "project.structure.side.proportion": "0.0",
     "run.code.analysis.last.selected.profile": "pProject Default",
     "settings.editor.selected.configurable": "preferences.pluginManager",
+    "to.speed.mode.migration.done": "true",
     "ts.external.directory.path": "C:\\Program Files\\JetBrains\\IntelliJ IDEA 2024.3.5\\plugins\\javascript-plugin\\jsLanguageServicesImpl\\external",
     "vue.rearranger.settings.migration": "true"
   }
@@ -108,8 +127,8 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-jdk-9823dce3aa75-a94e463ab2e7-intellij.indexing.shared.core-IU-243.26053.27" />
-        <option value="bundled-js-predefined-d6986cc7102b-1632447f56bf-JavaScript-IU-243.26053.27" />
+        <option value="bundled-jdk-30f59d01ecdd-2fc7cc6b9a17-intellij.indexing.shared.core-IU-253.31033.145" />
+        <option value="bundled-js-predefined-d6986cc7102b-9b0f141eb926-JavaScript-IU-253.31033.145" />
       </set>
     </attachedChunks>
   </component>
@@ -130,6 +149,7 @@
       <workItem from="1760013487151" duration="16704000" />
       <workItem from="1760190949684" duration="7872000" />
       <workItem from="1760435596254" duration="2310000" />
+      <workItem from="1796190557816" duration="1465000" />
     </task>
     <task id="LOCAL-00001" summary="lmao lmao">
       <option name="closed" value="true" />
