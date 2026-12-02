@@ -20,27 +20,6 @@ export interface Project {
     status?: string;
 }
 
-// Posts
-export interface Post {
-    id: number;
-    title: string;
-    excerpt: string;
-    content?: string;
-    date: string;
-    author: string;
-    authorBio?: string;
-    authorImage?: string;
-    category: string;
-    tags: string[];
-    slug: string;
-    featured: boolean;
-}
-
-export interface Category {
-    name: string;
-    count: number;
-}
-
 // Services
 export interface Service {
     id: number;

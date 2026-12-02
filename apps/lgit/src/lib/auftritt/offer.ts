@@ -33,9 +33,9 @@ export const OFFERS: Offer[] = [
     key: "website",
     name: "Der Auftritt",
     what: "Website",
-    lead: "Die Seite, die nach dem aussieht, was Sie verlangen.",
+    lead: "Eine individuell gestaltete Website mit klarem Weg zur Anfrage.",
     scope: [
-      "Struktur, Konzept und Gestaltung im eigenen Ton",
+      "Struktur, Konzept und Gestaltung",
       "Bis zu acht Seiten, Texte im Feinschliff",
       "Fotobriefing; eigene Fotografie auf Wunsch",
       "Klare Kontakt- und Terminwege",
@@ -68,9 +68,9 @@ export const OFFERS: Offer[] = [
     key: "integration",
     name: "Die Integration",
     what: "KI in Ihrer bestehenden Software",
-    lead: "Ein Anwendungsfall, sauber angebunden, statt einer Demo.",
+    lead: "Ein Anwendungsfall, produktiv an Ihre Systeme angebunden.",
     scope: [
-      "Prozessaufnahme: wo Texte, Dokumente oder Anfragen Zeit fressen",
+      "Prozessaufnahme: wo Texte, Dokumente oder Anfragen Zeit kosten",
       "Ein Anwendungsfall, produktiv: Entwurf, Klassifikation, Zusammenfassung, Extraktion",
       "Anbindung an Ihre Systeme, kein Parallelbetrieb",
       "Datenschutz-Setup: EU-Hosting, Auftragsverarbeitung, Protokollierung",
@@ -134,12 +134,12 @@ export const GRANT = {
 };
 
 export const INDUSTRIES: { name: string; line: string }[] = [
-  { name: "Kanzleien und Notariate", line: "Diskretion, die man sieht. Mandate kommen über Vertrauen, nicht über Banner." },
-  { name: "Steuerberatung und Wirtschaftsprüfung", line: "Ordnung als Versprechen. Der Auftritt zeigt, wie Sie arbeiten." },
-  { name: "Privatpraxen, Zahnmedizin, Ästhetik", line: "Selbstzahler entscheiden mit dem Auge. Terminbuchung auf Wunsch angebunden; Inhalte für Heilberufe setzen wir HWG- und berufsordnungskonform um, die fachliche Freigabe liegt bei Ihnen." },
-  { name: "Architektur und Innenarchitektur", line: "Ihr Werk verdient eine Bühne ohne Rahmen." },
-  { name: "Immobilien im Premiumsegment", line: "Objekte, die nach Wert aussehen. Exposés, die nicht nach Portal aussehen." },
-  { name: "Galerien, Auktionshäuser, Manufakturen", line: "Provenienz und Ruhe. Das Objekt spricht, die Seite hält den Mund." },
+  { name: "Kanzleien und Notariate", line: "Ruhiger, klarer Auftritt mit eindeutigen Kontaktwegen." },
+  { name: "Steuerberatung und Wirtschaftsprüfung", line: "Übersichtlicher Auftritt, der Ihre Leistungen klar darstellt." },
+  { name: "Privatpraxen, Zahnmedizin, Ästhetik", line: "Terminbuchung auf Wunsch angebunden; Inhalte für Heilberufe setzen wir HWG- und berufsordnungskonform um, die fachliche Freigabe liegt bei Ihnen." },
+  { name: "Architektur und Innenarchitektur", line: "Projekte und Arbeiten im Mittelpunkt, ruhig präsentiert." },
+  { name: "Immobilien im Premiumsegment", line: "Objektpräsentation und Exposés im eigenen Auftritt." },
+  { name: "Galerien, Auktionshäuser, Manufakturen", line: "Objekte und Bestände, zurückhaltend präsentiert." },
   { name: "Boutique-Hotels und Gastronomie", line: "Direktbuchung statt Plattformprovision; ein Buchungssystem binden wir nach Bedarf an." },
 ];
 

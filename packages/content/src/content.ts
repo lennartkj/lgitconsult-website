@@ -14,7 +14,7 @@ export interface RawContentItem {
 }
 
 // Define the content types
-export type ContentType = 'projects' | 'posts' | 'services' | 'pricing' | 'process';
+export type ContentType = 'projects' | 'services' | 'pricing' | 'process';
 
 // ── Content root resolution ────────────────────────────────────────────────
 // The MDX collections live in THIS package (packages/content/content), but the
@@ -58,7 +58,7 @@ const candidateRoots = (): string[] => {
 // A valid content root must actually contain the shared collections — not just
 // be a directory. (apps/lgit/content exists but holds only `audits`, so a bare
 // existsSync check would wrongly pick it. Validate against marker collections.)
-const MARKER_COLLECTIONS = ['projects', 'services', 'posts'];
+const MARKER_COLLECTIONS = ['projects', 'services'];
 
 const isValidRoot = (root: string): boolean => {
   try {

@@ -40,7 +40,7 @@ export default function Footer() {
           <div className="col-span-12 md:col-span-4">
             <span className="font-mono text-[12px] uppercase tracking-[0.2em] font-medium block mb-4">LGIT Consult</span>
             <p className="text-sm text-fg/40 max-w-xs leading-relaxed">
-              Websites, Webanwendungen und KI-Integration zum Festpreis. Für Unternehmen in Leipzig, bei denen der Auftritt das Vertrauenssignal ist.
+              Websites, Webanwendungen und KI-Integration zum Festpreis. Für Unternehmen in Leipzig.
             </p>
           </div>
 
@@ -48,9 +48,7 @@ export default function Footer() {
             <span className={headingClass}>Seiten</span>
             <ul className="space-y-3">
               <li><FooterLink href="/" className={linkClass}>Start</FooterLink></li>
-              <li><FooterLink href="/work" className={linkClass}>Projekte</FooterLink></li>
               <li><FooterLink href="/about" className={linkClass}>Über uns</FooterLink></li>
-              <li><FooterLink href="/journal" className={linkClass}>Journal</FooterLink></li>
             </ul>
           </div>
 

@@ -16,24 +16,12 @@ const fadeIn: Variants = {
     }),
 };
 
-const slideFromRight: Variants = {
-    hidden: { opacity: 0, x: 40 },
-    visible: {
-        opacity: 1,
-        x: 0,
-        transition: {
-            duration: 0.6,
-            ease: [0.16, 1, 0.3, 1] as unknown as Easing,
-        },
-    },
-};
-
 export default function AboutContent() {
     const values = [
-        { title: "Festpreis", number: "01", description: "Sie kennen den Preis, bevor es losgeht. Änderungen am Umfang vereinbaren wir vorher schriftlich, nie hinterher auf der Rechnung." },
-        { title: "Zurückhaltung", number: "02", description: "Das Objekt spricht, die Seite hält den Mund. Keine Effekte, die vom Inhalt ablenken, keine Vorlage, die nach Vorlage aussieht." },
-        { title: "Betrieb statt Demo", number: "03", description: "Was wir bauen, läuft: Hosting, Dokumentation, Einweisung und Übergabe gehören zum Auftrag, nicht zum Kleingedruckten." },
-        { title: "Leipzig", number: "04", description: "Erstgespräch in der Mädler-Passage, feste Abnahmepunkte, kurze Wege. Gebaut und in Betrieb: der XTE Webcourse der HTWK Leipzig." }
+        { title: "Festpreis", number: "01", description: "Der Preis steht vor dem Start fest. Änderungen am Umfang vereinbaren wir vorher schriftlich." },
+        { title: "Gestaltung", number: "02", description: "Ruhig und klar, individuell gestaltet. Keine Effekte, die vom Inhalt ablenken." },
+        { title: "Betrieb", number: "03", description: "Hosting, Dokumentation, Einweisung und Übergabe gehören zum Auftrag." },
+        { title: "Leipzig", number: "04", description: "Erstgespräch in der Mädler-Passage, feste Abnahmepunkte, kurze Wege. Referenzen nennen wir Ihnen gern auf Anfrage." }
     ];
 
     return (
@@ -54,7 +42,7 @@ export default function AboutContent() {
                                 LGIT Consult
                             </h1>
                             <p className="text-base md:text-lg text-fg/50 leading-relaxed max-w-lg">
-                                Das Büro von Lennart Gründel in der Leipziger Mädler-Passage. Websites, Webanwendungen und KI-Integration für Unternehmen, bei denen der Auftritt das Vertrauenssignal ist. Zum Festpreis, mit festen Abnahmepunkten, in Betrieb übergeben.
+                                Das Büro von Lennart Gründel in der Leipziger Mädler-Passage. Websites, Webanwendungen und KI-Integration. Zum Festpreis, mit festen Abnahmepunkten, in Betrieb übergeben.
                             </p>
                         </motion.div>
                     </div>
@@ -84,7 +72,7 @@ export default function AboutContent() {
                             custom={0}
                             className="col-span-12 md:col-span-3"
                         >
-                            <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-fg/40 block">002 — Haltung</span>
+                            <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-fg/40 block">002 — Leistung</span>
                         </motion.div>
                         <motion.div
                             initial="hidden"
@@ -94,9 +82,9 @@ export default function AboutContent() {
                             custom={1}
                             className="col-span-12 md:col-span-7"
                         >
-                            <h2 className="text-3xl md:text-4xl font-light tracking-tighter mb-8">Der Auftritt ist das Vertrauenssignal.</h2>
+                            <h2 className="text-3xl md:text-4xl font-light tracking-tighter mb-8">Was wir machen</h2>
                             <p className="text-base text-fg/50 leading-relaxed mb-6">
-                                Kanzleien, Praxen, Architekten, Immobilien, Manufakturen: Mandate und Aufträge kommen über Vertrauen, und das erste Vertrauenssignal ist heute die Website. Wir bauen sie so, dass sie zeigt, wie Sie arbeiten. Und wir binden an, was dahinter Zeit frisst: Terminbuchung, Mandantenportal, Bestand, die Dokumente, die ein Sprachmodell besser vorsortiert als ein Postfach.
+                                Wir bauen Websites und Webanwendungen, unter anderem für Kanzleien, Praxen, Architekturbüros, Immobilienunternehmen und Manufakturen. Dazu binden wir an, was im Alltag Zeit kostet: Terminbuchung, Mandantenportal, Bestand, Dokumente, die ein Sprachmodell vorsortiert.
                             </p>
                             <p className="text-base text-fg/50 leading-relaxed">
                                 Für Fotografie und Text holen wir bei Bedarf Partner aus Leipzig dazu. Die Verantwortung für das Ergebnis bleibt bei uns.
@@ -159,7 +147,7 @@ export default function AboutContent() {
                             className="col-span-12 md:col-span-6"
                         >
                             <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-fg/40 block mb-4">003 — Arbeitsweise</span>
-                            <h2 className="text-3xl md:text-4xl font-light tracking-tighter">Wofür wir stehen</h2>
+                            <h2 className="text-3xl md:text-4xl font-light tracking-tighter">So arbeiten wir</h2>
                         </motion.div>
                     </div>
 
@@ -191,22 +179,6 @@ export default function AboutContent() {
                 </div>
             </section>
 
-            {/* Full-bleed statement — rhythm break */}
-            <section className="py-20 md:py-28 border-t border-fg/10">
-                <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-                    <motion.div
-                        initial="hidden"
-                        whileInView="visible"
-                        viewport={{ once: true }}
-                        variants={slideFromRight}
-                        className="grid grid-cols-12"
-                    >
-                        <p className="col-span-12 md:col-span-8 md:col-start-3 text-2xl md:text-4xl font-light tracking-tight leading-snug text-fg/70">
-                            &bdquo;Zurückhaltung als Luxus. Systeme als Ästhetik. Die Spannung zwischen analog und digital: dort arbeiten wir.&ldquo;
-                        </p>
-                    </motion.div>
-                </div>
-            </section>
         </>
     );
 }

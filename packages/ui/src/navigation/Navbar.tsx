@@ -34,15 +34,13 @@ function NavLink({
   );
 }
 
-// One site, one offer (2026-09-07): the chrome carries the six pages of the
+// One site, one offer (2026-09-07): the chrome carries the pages of the
 // digital line and nothing else. The Creative line lives on rogue.berlin and
 // is no longer linked from git-consult.group.
 const navItems = [
   { name: "Start", href: "/" },
   { name: "Angebot", href: "/auftritt" },
-  { name: "Projekte", href: "/work" },
   { name: "Über uns", href: "/about" },
-  { name: "Journal", href: "/journal" },
   { name: "Kontakt", href: "/contact" },
 ];
 

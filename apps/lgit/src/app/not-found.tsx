@@ -18,7 +18,7 @@ export default function NotFound() {
               Diese Seite gibt es nicht.
             </h1>
             <p className="text-base md:text-lg text-fg/50 leading-relaxed max-w-lg mb-10">
-              Die Adresse ist veraltet oder falsch geschrieben. Das Angebot, die Projekte und der Kontakt sind über die Navigation erreichbar.
+              Die Adresse ist veraltet oder falsch geschrieben. Das Angebot und der Kontakt sind über die Navigation erreichbar.
             </p>
             <div className="flex flex-wrap gap-4">
               <Button href="/">Zur Startseite</Button>

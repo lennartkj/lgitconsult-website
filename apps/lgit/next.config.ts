@@ -29,16 +29,15 @@ const nextConfig: NextConfig = createNextConfig({
         permanent: true,
       },
       {
-        // The XTE case was filed under a misleading slug; keep the old URL alive.
-        // Projects are sections on /work (there never was a /work/<slug> page).
-        source: "/work/e-commerce-platform",
-        destination: "/work#xte-webcourse",
-        permanent: true,
+        // The project showcase (/work) and the journal left the site on
+        // 2026-12-02 (minimal site). Parked, not dead → temporary redirects.
+        source: "/work/:path*",
+        destination: "/",
+        permanent: false,
       },
       {
-        // Every other /work/<slug> (the six retired write-ups, old search hits).
-        source: "/work/:slug",
-        destination: "/work",
+        source: "/journal/:path*",
+        destination: "/",
         permanent: false,
       },
       {

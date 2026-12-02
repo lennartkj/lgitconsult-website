@@ -8,17 +8,6 @@ export {
 } from './projects';
 export type { Project } from './types';
 
-// Re-export Post-related functions and types
-export {
-  getAllPosts,
-  getFeaturedPosts,
-  getPostBySlug,
-  getRelatedPosts,
-  getCategories,
-    getPostsByCategory,
-} from './posts';
-export type { Post, Category } from './types';
-
 // Re-export Service/Pricing/Process-related functions and types
 export {
   getAllServices,

@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import LeadForm from "@/components/auftritt/LeadForm";
 import { GRANT, INDUSTRIES, OFFERS, formatEur, ownShare } from "@/lib/auftritt/offer";
 
@@ -27,7 +26,7 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: "https://git-consult.group/auftritt" },
   openGraph: {
-    title: "Sieht Ihr Auftritt nach dem aus, was Sie verlangen?",
+    title: "Websites, Webanwendungen und KI-Integration zum Festpreis",
     description:
       "Websites, Webanwendungen und KI-Integration zum Festpreis für Leipziger Unternehmen. Derzeit mit 35 bis 60 % der förderfähigen Kosten SAB-bezuschussbar, vorbehaltlich Bewilligung.",
     type: "website",
@@ -50,12 +49,11 @@ export default function AuftrittPage() {
         <header className="pt-24 md:pt-36 pb-16 md:pb-24 border-b border-[color:var(--fg)]/15">
           <p className={eyebrow}>LGIT Consult · Leipzig · Websites, Webanwendungen, KI-Integration</p>
           <h1 className="mt-8 max-w-4xl text-5xl md:text-7xl lg:text-[5.5rem] font-light tracking-tighter leading-[0.95] text-balance">
-            Sieht Ihr Auftritt nach dem aus, was Sie verlangen?
+            Websites, Webanwendungen und KI-Integration zum Festpreis.
           </h1>
           <p className="mt-10 max-w-2xl text-lg md:text-xl leading-relaxed text-foreground/75">
-            Mandanten, Patienten und Käufer prüfen Sie zuerst im Netz. Was sie dort sehen, entscheidet, ob Ihr
-            Preis plausibel wirkt. Wir bauen den Auftritt, der das aushält: Website, Webanwendung oder
-            KI-Integration, zum Festpreis, für Unternehmen in Leipzig.
+            Für Unternehmen in Leipzig: Website, Webanwendung oder KI-Integration, mit festem Preis, festem
+            Umfang und Übergabe in den Betrieb.
           </p>
           <p className="mt-6 max-w-2xl text-[15px] leading-relaxed text-foreground/70">
             Für Betriebe in {GRANT.regionsOpen.join(", ")} sind derzeit{" "}
@@ -69,40 +67,15 @@ export default function AuftrittPage() {
               Erstgespräch anfragen
             </a>
             <a href="#foerderung" className="ac-link inline-block text-center font-mono text-[12px] uppercase tracking-[0.2em] px-2 py-4">
-              Zur Förderung, nüchtern ↓
+              Zur Förderung ↓
             </a>
           </div>
         </header>
 
-        {/* ── The tell ─────────────────────────────────────────────────────── */}
-        <section className="py-20 md:py-28 border-b border-[color:var(--fg)]/15">
-          <div className="grid grid-cols-12 gap-8">
-            <div className="col-span-12 md:col-span-4">
-              <p className={eyebrow}>Das Tell</p>
-              <h2 className={`${h2} mt-4`}>Jeder Auftritt hat eines.</h2>
-            </div>
-            <div className="col-span-12 md:col-span-7 md:col-start-6 space-y-6 text-[17px] leading-relaxed text-foreground/80">
-              <p>
-                Das Stockfoto vom Händedruck. Der Baukasten-Footer. Die Öffnungszeiten von 2019. Das
-                Kontaktformular, das ins Leere läuft. Niemand spricht es aus, aber jeder liest es in drei
-                Sekunden: Hier wird gespart, wo man es sieht.
-              </p>
-              <p>
-                Bei einer Kanzlei, einer Praxis, einem Architekturbüro ist das kein Schönheitsfehler. Es ist ein
-                Preisnachlass, den Sie nie beschlossen haben.
-              </p>
-              <p>
-                Wir nehmen das Tell heraus. Nicht mit mehr Dekoration, sondern mit weniger: Typografie, Ruhe, ein
-                klarer Weg zur Anfrage, und Technik, die im Hintergrund einfach funktioniert.
-              </p>
-            </div>
-          </div>
-        </section>
-
         {/* ── Who ──────────────────────────────────────────────────────────── */}
         <section className="py-20 md:py-28 border-b border-[color:var(--fg)]/15">
           <p className={eyebrow}>Für wen</p>
-          <h2 className={`${h2} mt-4 max-w-3xl`}>Unternehmen, bei denen der Auftritt das Vertrauenssignal ist.</h2>
+          <h2 className={`${h2} mt-4 max-w-3xl`}>Branchen, für die wir arbeiten.</h2>
           <dl className="mt-14 border-t border-[color:var(--fg)]/15">
             {INDUSTRIES.map((i) => (
               <div key={i.name} className="grid grid-cols-12 gap-4 py-6 border-b border-[color:var(--fg)]/10">
@@ -111,16 +84,12 @@ export default function AuftrittPage() {
               </div>
             ))}
           </dl>
-          <p className="mt-8 max-w-2xl text-[14px] leading-relaxed text-subtle">
-            Wer die günstigste Website sucht, ist bei einem Baukasten besser aufgehoben. Wir sagen das im
-            Erstgespräch offen.
-          </p>
         </section>
 
         {/* ── Offers ───────────────────────────────────────────────────────── */}
         <section id="angebot" className="py-20 md:py-28 border-b border-[color:var(--fg)]/15">
           <p className={eyebrow}>Drei Formate, Festpreis</p>
-          <h2 className={`${h2} mt-4 max-w-3xl`}>Sie wissen vorher, was es kostet und was Sie bekommen.</h2>
+          <h2 className={`${h2} mt-4 max-w-3xl`}>Preis und Umfang stehen vorher fest.</h2>
           <div className="mt-14 grid grid-cols-1 md:grid-cols-3 gap-px bg-[color:var(--fg)]/15 border border-[color:var(--fg)]/15">
             {OFFERS.map((o) => (
               <article key={o.key} className="bg-[color:var(--bg)] p-7 md:p-8 flex flex-col">
@@ -168,7 +137,7 @@ export default function AuftrittPage() {
         <section id="foerderung" className="py-20 md:py-28 border-b border-[color:var(--fg)]/15">
           <div className="grid grid-cols-12 gap-8">
             <div className="col-span-12 md:col-span-4">
-              <p className={eyebrow}>Die Förderung, nüchtern</p>
+              <p className={eyebrow}>Förderung</p>
               <h2 className={`${h2} mt-4`}>Was die SAB zahlt, und was nicht.</h2>
               <p className="mt-6 text-[14px] leading-relaxed text-subtle">
                 Stand {GRANT.asOf}, nach der Richtlinie auf sab.sachsen.de. Verbindlich ist allein die SAB.
@@ -212,43 +181,16 @@ export default function AuftrittPage() {
           </div>
         </section>
 
-        {/* ── Reference ────────────────────────────────────────────────────── */}
-        <section className="py-20 md:py-28 border-b border-[color:var(--fg)]/15">
-          <div className="grid grid-cols-12 gap-8">
-            <div className="col-span-12 md:col-span-4">
-              <p className={eyebrow}>Referenz</p>
-              <h2 className={`${h2} mt-4`}>Gebaut, in Betrieb, bezahlt.</h2>
-            </div>
-            <div className="col-span-12 md:col-span-7 md:col-start-6">
-              <h3 className="text-2xl md:text-3xl font-light tracking-tight">XTE Webcourse, HTWK Leipzig</h3>
-              <p className="mt-5 text-[16px] leading-relaxed text-foreground/80">
-                Eine Lernplattform für technisches Englisch, als externer Auftragnehmer zum Festpreis gebaut und
-                in Abschnitten erweitert, so wie die Fakultät neues Material brauchte: Kursverwaltung, fünfzehn
-                Aufgabenformen, C-Tests mit Sofortbewertung, Karteikarten-Trainer, Fortschritt, Zertifikate,
-                Auswertungen für Lehrende, Administration. Zuletzt ein KI-Agent, der aus Quelltexten neue
-                Aufgaben entwirft.
-              </p>
-              <p className="mt-4 text-[14px] leading-relaxed text-subtle">
-                React und TypeScript, Kotlin auf Spring, Anmeldung über Hochschul-SSO (SAML2) und OAuth2. In
-                Produktion an der HTWK Leipzig.
-              </p>
-              <Link href="/work#xte-webcourse" className="ac-link mt-6 inline-block font-mono text-[11px] uppercase tracking-[0.2em]">
-                Zum Projekt ▸
-              </Link>
-            </div>
-          </div>
-        </section>
-
         {/* ── Process ──────────────────────────────────────────────────────── */}
         <section className="py-20 md:py-28 border-b border-[color:var(--fg)]/15">
           <p className={eyebrow}>Ablauf</p>
-          <h2 className={`${h2} mt-4 max-w-3xl`}>Sechs Schritte, kein Überraschungspreis.</h2>
+          <h2 className={`${h2} mt-4 max-w-3xl`}>Sechs Schritte.</h2>
           <ol className="mt-14 grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-8 text-[15px] leading-relaxed">
             <Step n="1" t="Erstgespräch">30 Minuten, kostenlos, per Telefon oder in der Mädler-Passage. Wir sagen Ihnen, ob es passt.</Step>
             <Step n="2" t="Konzept und Festpreisangebot">Unverbindlich und kostenfrei, in der Regel innerhalb einer Woche nach dem Erstgespräch. Mit einer Leistungsbeschreibung, die als Antragsanlage taugt.</Step>
             <Step n="3" t="Ihr Antrag bei der SAB">Sie stellen ihn, vor Projektbeginn. Wir liefern unser Festpreisangebot und die Leistungsbeschreibung als Anlage.</Step>
             <Step n="4" t="Bewilligung, dann Auftrag">Wenn Sie fördern lassen: Start nach der Bewilligung, auf Ihren Wunsch schon nach der Eingangsbestätigung der SAB, dann auf Ihr Förderrisiko. Ohne Förderung: Start nach Auftrag. Änderungen am Umfang vereinbaren wir vorher schriftlich.</Step>
-            <Step n="5" t="Umsetzung">Feste Abnahmepunkte. Sie sehen den Stand, nicht nur das Ergebnis.</Step>
+            <Step n="5" t="Umsetzung">Feste Abnahmepunkte, an denen Sie den Stand sehen.</Step>
             <Step n="6" t="Übergabe und Einweisung">Dokumentation, Schulung, Betrieb. Nach vollständiger Zahlung erhalten Sie die uneingeschränkten, übertragbaren Nutzungsrechte an den für Sie erstellten Inhalten und den Quellcode; Rechte Dritter (Schriften, Bibliotheken, Bildmaterial) richten sich nach deren Lizenzen.</Step>
           </ol>
         </section>
@@ -258,10 +200,9 @@ export default function AuftrittPage() {
           <div className="grid grid-cols-12 gap-8">
             <div className="col-span-12 md:col-span-4">
               <p className={eyebrow}>Erstgespräch</p>
-              <h2 className={`${h2} mt-4`}>Sagen Sie uns, worum es geht.</h2>
+              <h2 className={`${h2} mt-4`}>30 Minuten, kostenlos.</h2>
               <p className="mt-6 text-[15px] leading-relaxed text-foreground/70">
                 In der Regel antworten wir innerhalb eines Werktags, spätestens innerhalb von drei Werktagen.
-                Wenn es nicht passt, sagen wir das auch.
               </p>
               <p className="mt-8 text-[14px] leading-relaxed text-subtle">
                 LGIT Consult · Mädler-Passage, Aufgang B · Grimmaische Str. 2-4 · 04109 Leipzig
